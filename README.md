@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=FIND+FILE+DUPLICATES%3BMAKE+ROOM+WITH+CARE" width="100%" alt="Find file duplicates and make room with care" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/filetwin"><img src="https://img.shields.io/badge/DOWNLOAD-FILETWIN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download FileTwin" /></a>
+  <a href="https://gitapp.lol/app/filetwin"><img src="https://img.shields.io/badge/DOWNLOAD-FILETWIN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download FileTwin" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -30,7 +30,7 @@ These precautions are general guidance, not a description of FileTwin's interfac
 
 ## Package
 
-Open the [FileTwin download page](https://gitapp.shop/app/filetwin). Installation instructions have not been supplied.
+Open the [FileTwin download page](https://gitapp.lol/app/filetwin). Installation instructions have not been supplied.
 
 ### Archive password
 
@@ -39,7 +39,7 @@ Open the [FileTwin download page](https://gitapp.shop/app/filetwin). Installatio
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/filetwin"><img src="https://img.shields.io/badge/DOWNLOAD-FILETWIN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download FileTwin" /></a>
+  <a href="https://gitapp.lol/app/filetwin"><img src="https://img.shields.io/badge/DOWNLOAD-FILETWIN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download FileTwin" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
